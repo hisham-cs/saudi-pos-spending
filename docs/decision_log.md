@@ -16,3 +16,12 @@
 | 3 | Use Restaurants & Café as a comparison group for the VAT analysis | Separates the curfew-reopening effect from the pre-VAT buying effect |
 | 3 | Create the city reference table manually in Excel with coordinates | Small static table; coordinates avoid Power BI misplacing cities by name |
 | 3 | Exclude "Other" from the city reference table | Not a single location; the map notes it covers 70.6% of spending |
+| 3 | Use full years 2021–2024 for annual comparisons | 2020 (starts in April) and 2025 (ends in July) are partial years |
+| 3 | Compare average weekly spending, not yearly totals | 2023 has 53 weeks, which would inflate its yearly total |
+| 3 | Average transaction = sum(value) ÷ sum(transactions) | A mean of weekly averages gives every week equal weight regardless of its size |
+| 3 | Compare 2025 year-to-date with the same day-of-year window of 2024 | 2025 data ends on 6 July; the same window keeps both Eids in both years |
+| 3 | "Normal week" = 9-week centred rolling median; effects measured as % above or below normal | The median is not pulled up or down by Eid spikes and drops |
+| 3 | Measure the payday effect after removing Ramadan and Eid weeks | So the difference comes from payday only |
+| 3 | Real spending uses CPI 2023 = 100 with the sector → CPI division mapping | Separates real growth from price growth for each sector |
+| 3 | Dashboard changes: new title "Card spending grew 41% since 2021, but growth is slowing"; replace the "Outside 10 cities" card with "Riyadh share 33.7%"; replace the "7 of 10 biggest jumps" claim with "payday weeks +12%"; label the "Other" sector as "Unclassified" | Matches the Part B findings: the share outside the 10 cities is stable, so Riyadh's rising share is the real story; "Unclassified" avoids confusion with "Other" cities |
+| 3 | Precompute week effects and real spending in Python (`week_effects.csv`, `real_spend_annual.csv`) | A 9-week rolling median and CPI adjustment by sector are hard in DAX |
