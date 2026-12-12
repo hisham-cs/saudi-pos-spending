@@ -1,0 +1,35 @@
+{
+  "name": "Saudi POS - Green & Sand",
+  "dataColors": ["#0F6B4F", "#C9A24D", "#8CC2AE", "#B5523B", "#66726B", "#C3C9C5", "#1E8A5F", "#7A5C14"],
+  "background": "#FFFFFF",
+  "foreground": "#1A221E",
+  "tableAccent": "#0F6B4F",
+  "good": "#1E8A5F",
+  "neutral": "#C3C9C5",
+  "bad": "#B5523B",
+  "maximum": "#0F6B4F",
+  "center": "#8CC2AE",
+  "minimum": "#F3F5F2",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#0F6B4F"},
+    "title":   {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1A221E"},
+    "header":  {"fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1A221E"},
+    "label":   {"fontFace": "Segoe UI", "fontSize": 10, "color": "#66726B"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E4E8E3"}}, "radius": 12}],
+        "dropShadow": [{"show": false}],
+        "title": [{"fontColor": {"solid": {"color": "#1A221E"}}, "fontSize": 12}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F3F5F2"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F3F5F2"}}}]
+      }
+    }
+  }
+}
